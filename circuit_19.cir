@@ -1,0 +1,10 @@
+Linear Circuit
+Vp 2 0 AC 1
+R1 4 0 1k
+C1 4 0 159n
+Ginput 0 4 2 3 10
+Eoutput 3 0 4 0 1
+.PLOT AC V(3)
+.AC DEC 10 1 1g
+.End
+
